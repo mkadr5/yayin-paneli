@@ -1,0 +1,27 @@
+{
+  "metin": {
+    "apple": { "ad": 30, "altBaslik": 30, "anahtarKelimeler": 100, "tanitimMetni": 170, "aciklama": 4000, "yenilikler": 4000 },
+    "google": { "ad": 30, "kisaAciklama": 80, "aciklama": 4000, "yenilikler": 500 }
+  },
+  "zorunluMetin": { "apple": ["ad", "altBaslik", "anahtarKelimeler", "aciklama"], "google": ["ad", "kisaAciklama", "aciklama"] },
+  "gorsel": {
+    "apple-iphone": { "ad": "iPhone 6.9 inç", "boyutlar": ["1320x2868", "1290x2796", "1260x2736"], "enAz": 1, "enCok": 10, "saydamYok": true },
+    "apple-ipad": { "ad": "iPad 13 inç", "boyutlar": ["2064x2752", "2048x2732"], "enAz": 1, "enCok": 10, "saydamYok": true },
+    "google-telefon": { "ad": "Android telefon", "kenar": [320, 3840], "oran": 2, "enAz": 2, "enCok": 8, "saydamYok": true },
+    "google-tablet": { "ad": "Android tablet", "kenar": [320, 3840], "oran": 2, "enAz": 1, "enCok": 8, "saydamYok": true, "istegeBagli": true }
+  },
+  "ekGorsel": {
+    "google-ikon.png": { "ad": "Google Play simgesi", "boyutlar": ["512x512"] },
+    "google-one-cikan.png": { "ad": "Google Play öne çıkan görsel", "boyutlar": ["1024x500"], "yatay": false },
+    "satin-alma.png": { "ad": "Satın alma ekranı", "aralik": [640, 640, 3000, 3000] },
+    "apple-vitrin/apple-header.png": { "ad": "App Store başlık görseli", "boyutlar": ["3840x1646"], "yatay": false, "saydamYok": true },
+    "apple-vitrin/apple-search.png": { "ad": "App Store arama görseli", "aralik": [1920, 1280, 3840, 2560], "saydamYok": true },
+    "basarim": { "ad": "Başarım görseli", "boyutlar": ["1024x1024"], "saydamYok": true }
+  },
+  "tekGorsel": { "google-ikon.png": "512x512", "google-one-cikan.png": "1024x500" },
+  "urun": { "ad": 30, "aciklama": 45 },
+  "abonelikSuresi": ["P1W", "P1M", "P2M", "P3M", "P6M", "P1Y"],
+  "denemeSuresi": ["P3D", "P1W", "P2W", "P1M", "P2M", "P3M", "P6M", "P1Y"],
+  "hedefApi": 36,
+  "googleBasliktaYasak": ["free", "best", "#1", "top", "new", "sale", "ücretsiz", "bedava", "en iyi"]
+}

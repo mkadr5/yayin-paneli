@@ -1,0 +1,34 @@
+{
+  "guncelleme": "2026-12-24",
+  "tanitim": { "en": "Place numbered blocks on the board and merge matching pairs to reach the target. Play through hundreds of levels, open new worlds and use boosters when a level gets hard." },
+  "cihazda": {
+    "en": "Progress, stars, coins, items",
+    "tr": ["Oyun ilerlemesi: seviye, yıldızlar, görevler, günlük ödüller, koleksiyon ve hikâye ilerlemesi", "Altın (coin), can ve güçlendirici (booster) sayıları, açılan temalar ve stiller"]
+  },
+  "ayarlar": { "tr": "dil, ses, müzik, titreşim ve azaltılmış efektler" },
+  "yerelKisa": { "en": "progress, coins and boosters" },
+  "analiz": {
+    "oyun": [
+      { "baslik": { "en": "Levels:", "tr": "Bölümler:" }, "metin": { "en": "levels started, won, lost or left, with the number of attempts, time played, moves, boosters and revives used, stars, the reason for losing and how smoothly the game ran", "tr": "başlatılan, kazanılan, kaybedilen veya yarıda bırakılan bölümler; deneme sayısı, oynama süresi, hamle sayısı, kullanılan güçlendiriciler ve kurtarmalar, yıldızlar, kaybetme nedeni ve oyunun ne kadar akıcı çalıştığı" } },
+      { "baslik": { "en": "Game activity:", "tr": "Oyun içi hareketler:" }, "metin": { "en": "screens opened, tutorial, coins earned and spent, chests, daily rewards and challenges, chosen styles and language, and your answers to the notification and leaderboard invitations", "tr": "açılan ekranlar, eğitim bölümü, kazanılan ve harcanan altınlar, sandıklar, günlük ödüller ve meydan okumalar, seçilen görünümler ve dil, bildirim ve sıralama davetlerine verdiğiniz cevaplar" } }
+    ],
+    "gruplar": { "baslik": { "en": "Player groups:", "tr": "Oyuncu grupları:" }, "metin": { "en": "your range of progress, whether you have ever bought something or removed ads, whether you are stuck on a level, the game language and whether the game runs slowly or smoothly on your phone", "tr": "ilerleme aralığınız, daha önce satın alma yapıp yapmadığınız, reklamları kaldırıp kaldırmadığınız, bir bölümde takılıp takılmadığınız, oyunun dili ve telefonunuzda oyunun yavaş mı akıcı mı çalıştığı" } },
+    "cokme": { "baslik": { "en": "Crashes:" }, "metin": { "en": "technical details of the error, with the level, world and screen that were open" } },
+    "cokmeAninda": { "tr": "o sırada açık olan bölümü, dünyayı ve ekranı" }
+  },
+  "uzakOrnek": { "en": "level difficulty, coin rewards and how often ads appear", "tr": "Bölüm zorluğu, altın ödülleri ve reklam sıklığı" },
+  "kalkanReklam": { "en": "banner ads and the ads between levels", "tr": "banner reklamları ve seviyeler arasındaki tam ekran reklamları" },
+  "kalkanReklamUzun": { "en": "banner ads and the full-screen ads between levels" },
+  "reklamTurleri": { "tr": "Banner reklamlar, seviyeler arasındaki tam ekran reklamlar ve bir ödül karşılığında izlemeyi sizin seçtiğiniz ödüllü reklamlar" },
+  "hatirlatmaSiklik": { "en": "at most two a day for the next two weeks", "tr": "önümüzdeki iki hafta için günde en fazla iki tane" },
+  "hatirlatmaOrnek": { "en": "that your daily reward is ready, that your lives are full or that a level is waiting", "tr": "günlük ödülünüzün hazır olduğunu, canlarınızın dolduğunu veya bir bölümün sizi beklediğini" },
+  "grupOrnek": { "en": "players in a certain range of levels or players who have bought something", "tr": "belirli bölümler arasındaki veya daha önce satın alma yapmış oyuncular" },
+  "siralama": { "en": "the number of levels you cleared, your total stars and the achievements you earned", "tr": "geçtiğiniz bölüm sayısı, toplam yıldızınız ve kazandığınız başarımlar" },
+  "siralamaKisa": { "en": "levels cleared, stars and achievements" },
+  "urunler": { "en": "ad removal, the Starter Pack, a Starter Pack upgrade for players who already removed ads, coins and the piggy bank" },
+  "geriYuklenen": { "en": "permanent ad removal, including the ad removal in the Starter Pack" },
+  "geriYuklenenKisa": { "en": "ad removal, including the one in the Starter Pack," },
+  "geriYuklenmeyen": { "en": "coins, boosters and other items that are used up in the game" },
+  "geriYuklenmeyenKisa": { "en": "coins, boosters and other consumed items" },
+  "sanal": { "en": "coins and items" }
+}

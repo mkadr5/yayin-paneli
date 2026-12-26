@@ -1,0 +1,16 @@
+.veri/
+ayarlar.json
+oyunlar.json
+.DS_Store
+.crashlytics
+node_modules/
+# Anahtar ve imza dosyaları bu depoya asla girmesin
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+key.properties
+*service*account*.json
+google-services.json
+GoogleService-Info.plist

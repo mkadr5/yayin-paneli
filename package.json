@@ -1,0 +1,17 @@
+{
+  "name": "yayin-paneli",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Unity ve Flutter oyunlarını yayına hazırlayan yerel MCP ve panel",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "panel": "node src/panel.mjs",
+    "mcp": "node src/mcp.mjs",
+    "test": "node --test",
+    "kontrol": "node src/cli.mjs kontrol"
+  }
+}

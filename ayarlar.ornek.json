@@ -1,0 +1,20 @@
+{
+  "yayinci": "Stüdyonun adı",
+  "eposta": "destek@example.com",
+  "site": "https://siten.example.com",
+  "magazaDilleri": [
+    "en",
+    "tr",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "ru",
+    "ja",
+    "ko",
+    "ar"
+  ],
+  "panelPortu": 4747,
+  "anahtarlar": {}
+}

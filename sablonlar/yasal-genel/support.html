@@ -1,0 +1,71 @@
+<header class="support-header">
+  <div class="app-icon" id="appIcon" style="background: radial-gradient(circle at 30% 0, {{renk1}}, {{renk2}} 70%, #0b0d14);">
+    <img src="../uploads/apps/{{slug}}.png" alt="{{ad}} App Icon" onerror="this.parentNode.classList.add('icon-fallback')" />
+    <div class="fallback-letter">{{harf}}</div>
+  </div>
+  <div>
+    <h1>{{magazaAdi}}</h1>
+    <div class="subtitle">Support &amp; Contact</div>
+  </div>
+</header>
+
+<section>
+  <h2>About the App</h2>
+  <p>{{tanitim.en}}</p>
+</section>
+
+<section>
+  <h2>Need Help?</h2>
+  <p>Contact us for:</p>
+  <ul>
+    <li>Bugs, crashes, or unexpected behavior</li>
+    <li>Progress, saved data, or settings issues</li>
+[[?hesap]]    <li>Signing in or deleting your account</li>
+[[/hesap]][[?satinAlma]]    <li>In-app purchases or Restore Purchases</li>
+[[/satinAlma]][[?siralama]]    <li>Leaderboards and achievements</li>
+[[/siralama]][[?izin]]    <li>Privacy choices[[?reklam]] and ads[[/reklam]]</li>
+[[/izin]]    <li>Privacy or personal data requests</li>
+  </ul>
+  <div class="contact-box">
+    Email:
+    <a href="mailto:{{eposta}}">{{eposta}}</a><br><br>
+    Please include your device model, iOS/Android version, app version,
+    and steps to reproduce the issue. Screenshots are helpful.
+    Never send us passwords or payment card details.
+  </div>
+</section>
+
+[[?satinAlma]]<section>
+  <h2>Restore Purchases</h2>
+  <p>If you reinstalled the app or switched devices, open <strong>Settings → Restore Purchases</strong> in the app while signed in with the same Apple ID or Google account used for the purchase.</p>
+  <ul>
+    <li><strong>Can be restored:</strong> {{geriYuklenen.en}}.</li>
+    <li><strong>Cannot be restored:</strong> {{geriYuklenmeyen.en}}.</li>
+  </ul>
+[[?abonelik]]  <p>To cancel a subscription, use your Apple Account or Google Play subscription settings. Deleting the app does not cancel it.</p>
+[[/abonelik]]  <p>Payments are taken by Apple or Google. You can request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> or in your Google Play order history. Your statutory consumer rights are not affected.</p>
+</section>
+
+[[/satinAlma]][[?hesap]]<section>
+  <h2>Delete Your Account</h2>
+  <p>In the app, open <strong>Settings → Delete account</strong>. If you no longer have the app, follow the steps on <a href="delete-account">the account deletion page</a>.</p>
+</section>
+
+[[/hesap]]<section>
+  <h2>Personal Data Requests</h2>
+  <p>To ask about, correct or delete personal data, email <a href="mailto:{{eposta}}">{{eposta}}</a> with the subject “Privacy request”. We answer free of charge as soon as possible and within 30 days at the latest, unless the law allows otherwise.</p>
+</section>
+
+<section>
+  <h2>Publisher</h2>
+  <p>
+    {{yayinci}} — individual developer<br>
+    Türkiye<br>
+    Email: <a href="mailto:{{eposta}}">{{eposta}}</a>
+  </p>
+</section>
+
+<section>
+  <h2>Legal &amp; Policies</h2>
+  <p><a href="privacy">Privacy Policy</a> · <a href="data-protection">KVKK Aydınlatma Metni</a> · <a href="terms">Terms of Use</a></p>
+</section>

@@ -1,0 +1,119 @@
+<header class="support-header">
+  <div class="app-icon" id="appIcon" style="background: radial-gradient(circle at 30% 0, {{renk1}}, {{renk2}} 70%, #0b0d14);">
+    <img src="../uploads/apps/{{slug}}.png" alt="{{ad}} App Icon" onerror="this.parentNode.classList.add('icon-fallback')" />
+    <div class="fallback-letter">{{harf}}</div>
+  </div>
+  <div>
+    <h1>{{magazaAdi}}</h1>
+    <div class="subtitle">Support &amp; Contact</div>
+  </div>
+</header>
+
+<section>
+  <h2>About the App</h2>
+  <p>{{tanitim.en}}</p>
+[[?cokDil]]  <p>The app is available in {{dilListesi.en}}. Change the language in <strong>Settings → Language</strong>.</p>
+[[/cokDil]]</section>
+
+<section>
+  <h2>Need Help?</h2>
+  <p>Contact us for:</p>
+  <ul>
+    <li>Bugs, crashes, or unexpected behavior</li>
+    <li>Progress, saved data, or settings issues</li>
+[[?satinAlma]]    <li>In-app purchases or Restore Purchases</li>
+[[/satinAlma]][[?siralama]]    <li>Leaderboards and achievements</li>
+[[/siralama]]    <li>[[?bildirim]]Ads, notifications, or consent questions[[/bildirim]][[!bildirim]]Ads or consent questions[[/bildirim]]</li>
+    <li>Privacy or personal data requests</li>
+  </ul>
+  <div class="contact-box">
+    Email:
+    <a href="mailto:{{eposta}}">{{eposta}}</a><br><br>
+    The easiest way is <strong>Settings → Support</strong> in the app: it adds the app version,
+    device model, system version[[?seviyeli]] and your level[[/seviyeli]] to the email for you.<br><br>
+    Otherwise, please include your device model, iOS/Android version, app version,
+    and steps to reproduce the issue. Screenshots are helpful.
+    Never send us passwords or payment card details.
+  </div>
+</section>
+
+[[?satinAlma]]<section>
+  <h2>Restore Purchases</h2>
+  <p>
+    If you reinstalled the app or switched devices, open
+    <strong>Settings → Restore Purchases</strong> in the app while signed in with the same
+    Apple ID or Google account used for the purchase.
+  </p>
+  <ul>
+    <li><strong>Can be restored:</strong> {{geriYuklenen.en}}.</li>
+    <li><strong>Cannot be restored:</strong> {{geriYuklenmeyen.en}}.</li>
+  </ul>
+  <p>If you paid but did not receive an item, email us with the date of purchase and the order number from your store receipt.</p>
+</section>
+
+[[/satinAlma]][[?siralama]]<section>
+  <h2>Leaderboards and Achievements</h2>
+  <p>Tap the trophy button on the home screen. The app uses <strong>Game Center</strong> on iPhone and iPad, and <strong>Google Play Games</strong> on Android. This is optional.</p>
+  <ul>
+    <li><strong>“Could not connect”:</strong> check your internet connection and make sure you are signed in under <strong>Settings → Game Center</strong> on iPhone or iPad, or in Google Play Games on Android. Then try again.</li>
+    <li><strong>Who sees my name and scores?</strong> This depends on your Game Center or Play Games privacy settings. You can change them there.</li>
+    <li><strong>Is my progress backed up there?</strong> No. Only {{siralamaKisa.en}} are sent. Your {{yerelKisa.en}} stay on your device.</li>
+  </ul>
+</section>
+
+[[/siralama]][[?surum]]<section>
+  <h2>“Time to Update”</h2>
+  <p>If the app asks for an update, that version is no longer supported. Install the new version from the App Store or Google Play over the old one. Do not delete the app first, because your progress is stored in it.</p>
+</section>
+
+[[/surum]][[?satinAlma]]<section>
+  <h2>Refunds</h2>
+  <p>Payments are taken by Apple or Google, so refund requests are normally made through them:</p>
+  <ul>
+    <li><strong>Apple:</strong> <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a></li>
+    <li><strong>Google Play:</strong> your order history in Google Play</li>
+  </ul>
+  <p>If an item is faulty or was not delivered, you can also contact us. Your statutory consumer rights are not affected.</p>
+</section>
+
+[[/satinAlma]]<section>
+  <h2>Privacy Choices and Notifications</h2>
+  <ul>
+    <li><strong>Analytics and personalized ads:</strong> change or withdraw your choice at any time in <strong>Settings → Privacy choices</strong>. You can play the full game without agreeing.</li>
+[[?bildirim]]    <li><strong>Notifications:</strong> turn them off in the app's Settings or in your device settings.</li>
+[[/bildirim]]    <li><strong>Data on your device:</strong> deleting the app removes the progress saved on that device. A copy may remain in your own iCloud or Google backup.[[?siralama]] Scores and achievements stay in your Game Center or Play Games account.[[/siralama]]</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Personal Data Requests</h2>
+  <p>
+    To ask about, correct or delete personal data, email
+    <a href="mailto:{{eposta}}">{{eposta}}</a> with the subject
+    “Privacy request”. The app has no accounts, so we may ask for limited extra information
+    to find the data that relates to you. We answer free of charge as soon as possible and
+    within 30 days at the latest, unless the law allows otherwise.
+  </p>
+</section>
+
+<section>
+  <h2>Response Time</h2>
+  <p>
+    We aim to reply to support messages within 2–3 business days. During busy periods it may
+    take a little longer.
+  </p>
+</section>
+
+<section>
+  <h2>Publisher</h2>
+  <p>
+    {{yayinci}} — individual developer<br>
+    Türkiye<br>
+    Email: <a href="mailto:{{eposta}}">{{eposta}}</a>
+  </p>
+</section>
+
+<section>
+  <h2>Legal &amp; Policies</h2>
+  <p><a href="privacy">Privacy Policy</a> · <a href="data-protection">KVKK Aydınlatma Metni</a> · <a href="terms">Terms of Use</a></p>
+</section>

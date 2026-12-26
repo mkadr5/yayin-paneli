@@ -1,0 +1,159 @@
+<h1>KVKK Aydınlatma Metni</h1>
+<p><strong>{{magazaAdi}}</strong><br>
+<strong>Veri Sorumlusu:</strong> {{yayinci}}<br>
+<strong>Uygulama Kimliği:</strong> {{kimlik}}<br>
+<strong>Son Güncelleme:</strong> {{tarih.tr}}</p>
+
+<p>Bu aydınlatma metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) 10. maddesi ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca hazırlanmıştır. {{ad}} mobil uygulamasını (“{{ad}}” veya “uygulama”) kullanırken hangi kişisel verilerinizin, hangi amaçla ve hangi hukuki sebeple işlendiğini, kimlere aktarıldığını, nasıl toplandığını ve haklarınızı açıklar. Daha ayrıntılı bilgi için <a href="{{site}}/{{slug}}/privacy" style="color: var(--accent-soft);">Gizlilik Politikamızı</a> (İngilizce) inceleyebilirsiniz.</p>
+<p><strong>Bu metin bir açık rıza beyanı değildir.</strong> Bu metni okumanız rıza verdiğiniz anlamına gelmez.[[?izin]] Rıza gereken işlemler için seçiminiz, uygulamayı ilk açtığınızda çıkan pencerede ayrıca sorulur.[[/izin]]</p>
+
+<hr>
+
+<h2>[[h2]]. Veri Sorumlusu</h2>
+<p>Kişisel verileriniz, veri sorumlusu sıfatıyla {{yayinci}} adıyla yayın yapan, Türkiye’de yerleşik bireysel geliştirici (“biz”) tarafından işlenmektedir. Bize <strong><a href="mailto:{{eposta}}" style="color: var(--accent-soft);">{{eposta}}</a></strong> adresinden ulaşabilirsiniz.</p>
+
+<hr>
+
+<h2>[[h2]]. İşlenen Kişisel Veriler</h2>
+<h3>Cihazınızda saklanan veriler</h3>
+<p>Aşağıdaki bilgiler cihazınızda tutulur ve bize gönderilmez:</p>
+<ul>
+{{cihazdaMadde.tr}}<li>Uygulama ayarlarınız[[?izin]] ve gizlilik tercihleriniz[[/izin]]</li>
+</ul>
+<p>Bu veriler, uygulamayı silene veya uygulama verilerini temizleyene kadar cihazınızda kalır. Cihazınızın kendi yedekleme özelliği bu verileri de yedekleyebilir.</p>
+[[?hesap]]<h3>Hesap verileri</h3>
+<p>Hesap açarsanız, cihazlarınızda oturum açabilmeniz için Firebase Authentication (Google) {{hesapVerisi.tr}} işler. Apple ile girişte e-posta adresinizi gizleyebilirsiniz.</p>
+[[/hesap]][[?bulutKayit]]<h3>Buluttaki ilerlemeniz</h3>
+<p>Oturum açtıysanız ilerlemeniz, başka bir cihazda geri yüklenebilmesi için hesabınızla birlikte Google Cloud Firestore’da saklanır.</p>
+[[/bulutKayit]][[?analiz]]<h3>Kullanım verileri (yalnızca açık rızanızla)</h3>
+<p>İzin verirseniz uygulamanın nasıl kullanıldığını anlamak ve onu iyileştirmek için Google Analytics for Firebase kullanırız. Uygulama kurulum kimliği, cihaz modeli, işletim sistemi, uygulama sürümü, dil, oturum bilgileri ve IP adresinden türetilen yaklaşık konumla birlikte şunlar kaydedilir:</p>
+<ul>
+{{analizOyun.tr}}</ul>
+<p>Bu kayıtlara adınızı veya e-posta adresinizi eklemeyiz.</p>
+[[/analiz]][[?cokme]]<h3>Çökme raporları (yalnızca açık rızanızla)</h3>
+<p>İzin verirseniz uygulama çöktüğünde Firebase Crashlytics bir rapor gönderir. Rapor; hatanın kodun neresinde oluştuğunu, cihaz modelini, işletim sistemi ve uygulama sürümünü ve kurulum kimliklerini içerir.</p>
+[[/cokme]][[?uzakAyar]]<h3>Uzaktan ayarlar</h3>
+<p>Uygulama, ayarlarını güncelleme yayımlamadan düzeltebilmek için Firebase Remote Config kullanır. Bu sırada Google, uygulama kurulum kimliğini ve uygulama sürümü, dil, ülke ve saat dilimi gibi teknik bilgileri işler.</p>
+[[/uzakAyar]][[?reklam]]<h3>Reklam verileri (Google AdMob)</h3>
+<p><strong>Kişiselleştirilmiş reklamlar</strong> yalnızca açık rızanızla gösterilir. Bunun için reklam kimliği, cihaz bilgileri, IP adresi, yaklaşık konum ve reklam etkileşimleri işlenebilir. iPhone ve iPad’de ayrıca Apple’ın izleme iznini vermeniz gerekir. <strong>Rıza vermezseniz</strong> kişiselleştirilmemiş reklam gösterilir; bunun için de gösterim, ölçüm ve sahteciliğin önlenmesi amacıyla sınırlı teknik veriler işlenir.</p>
+[[/reklam]][[?satinAlma]]<h3>Satın alma verileri</h3>
+<p>Ürünler Apple App Store veya Google Play üzerinden satılır. Ürünü teslim etmek ve gerektiğinde geri yüklemek için ürün, işlem durumu ve işlem numarası bilgilerini alırız. Kart veya fatura bilgilerinizi almayız.</p>
+[[/satinAlma]][[?bildirim]]<h3>Bildirimler (yalnızca izninizle)</h3>
+<p>[[?hatirlatma]]Hatırlatmalar telefonunuzda planlanır; bunun için telefonunuzdan veri çıkmaz.[[/hatirlatma]][[?push]] Duyuruları iletmek için Firebase Cloud Messaging uygulama kurulum kimliği ve bildirim anahtarı kullanır.[[/push]]</p>
+[[/bildirim]][[?siralama]]<h3>Sıralama listeleri ve başarımlar (yalnızca siz katılırsanız veya açarsanız)</h3>
+<p>Uygulama Apple Game Center’a veya Google Play Games’e bağlanabilir ve şunları gönderir: {{siralama.tr}}. Oradaki ayarlarınıza bağlı olarak diğer oyuncular oyuncu adınızı, resminizi, puanlarınızı ve başarımlarınızı görebilir.</p>
+[[/siralama]][[?unity]]<h3>Oyun motoru teknik verileri</h3>
+<p>Uygulama Unity ile geliştirilmiştir. Unity motoru; cihaz modeli, işletim sistemi, uygulama sürümü ve IP adresi gibi temel teknik bilgileri Unity Technologies’e gönderebilir.</p>
+[[/unity]]<h3>Bize yazdığınızda</h3>
+<p>Bize e-posta gönderirseniz e-posta adresinizi, mesajınızı ve eklediğiniz dosyaları alırız. Bunları yalnızca size yanıt vermek ve talebinizi sonuçlandırmak için kullanırız.</p>
+
+<hr>
+
+<h2>[[h2]]. İşleme Amaçları ve Hukuki Sebepler</h2>
+<ul>
+<li><strong>Uygulamanın sunulması[[?hesap]], hesabınızın yönetilmesi[[/hesap]][[?satinAlma]] ve satın alınan ürünlerin teslimi[[/satinAlma]]:</strong> sözleşmenin kurulması veya ifası (KVKK m. 5/2-c).</li>
+[[?siralama]]<li><strong>Sıralama listeleri ve başarımlar:</strong> talep ettiğiniz hizmetin yerine getirilmesi, yani sözleşmenin ifası (m. 5/2-c).</li>
+[[/siralama]][[?izin]]<li><strong>{{izinliler.tr}}:</strong> açık rıza (m. 5/1).</li>
+[[/izin]][[?reklam]]<li><strong>Kişiselleştirilmemiş reklamların gösterilmesi ve ölçülmesi, sahteciliğin önlenmesi:</strong> temel hak ve özgürlüklerinize zarar vermemek kaydıyla meşru menfaatimiz (m. 5/2-f).</li>
+[[/reklam]][[?uzakAyar]]<li><strong>Uzaktan ayarlar:</strong> meşru menfaatimiz (m. 5/2-f).</li>
+[[/uzakAyar]][[?bildirim]]<li><strong>Bildirimler:</strong> açık rıza (m. 5/1).</li>
+[[/bildirim]][[?unity]]<li><strong>Uygulamanın teknik olarak çalışması ve uyumluluğu</strong> (oyun motoru verileri): meşru menfaatimiz (m. 5/2-f).</li>
+[[/unity]]<li><strong>Destek mesajlarınızın yanıtlanması:</strong> sözleşmenin ifası (m. 5/2-c) ve meşru menfaatimiz (m. 5/2-f). KVKK kapsamındaki başvurularınızın yanıtlanması: hukuki yükümlülüğümüz (m. 5/2-ç).</li>
+<li><strong>Mevzuattan doğan yükümlülükler</strong> ve yetkili kurumların talepleri: hukuki yükümlülük (m. 5/2-ç).</li>
+<li><strong>Bir hakkın tesisi, kullanılması veya korunması:</strong> m. 5/2-e.</li>
+</ul>
+
+<hr>
+
+<h2>[[h2]]. Aktarılan Taraflar ve Yurt Dışına Aktarım</h2>
+<ul>
+<li><strong>Google ve bağlı şirketleri:</strong> Google Play (dağıtım[[?satinAlma]] ve ödeme[[/satinAlma]])[[?reklam]], AdMob ve User Messaging Platform (reklam ve reklam izni)[[/reklam]][[?firebase]], Firebase ({{firebaseListe.tr}})[[/firebase]][[?siralama]], Google Play Games (sıralama listeleri ve başarımlar)[[/siralama]].</li>
+<li><strong>Apple ve bağlı şirketleri:</strong> App Store (dağıtım[[?satinAlma]] ve ödeme[[/satinAlma]])[[?siralama]], Game Center (sıralama listeleri ve başarımlar)[[/siralama]].</li>
+[[?reklam]]<li><strong>Google’ın reklam iş ortakları:</strong> reklamların gösterilmesi ve ölçülmesi.</li>
+[[/reklam]][[?unity]]<li><strong>Unity Technologies:</strong> oyun motoru.</li>
+[[/unity]]<li><strong>Barındırma ve e-posta hizmeti sağlayıcılarımız:</strong> web sitemiz ve destek yazışmaları.</li>
+<li><strong>Yetkili kamu kurum ve kuruluşları:</strong> mevzuatın gerektirdiği hâllerde.</li>
+</ul>
+<p>Bu sağlayıcılar verileri, Amerika Birleşik Devletleri dahil olmak üzere Türkiye dışındaki ülkelerde işleyebilir. Aktarım, KVKK’nın 9. maddesinde öngörülen şartlar çerçevesinde yapılır.</p>
+
+<hr>
+
+<h2>[[h2]]. Toplama Yöntemi</h2>
+<p>Verileriniz; uygulamayı kullandığınız sırada elektronik ortamda ve otomatik yollarla[[?satinAlma]], satın almalarda Apple ve Google aracılığıyla[[/satinAlma]], bize yazdığınızda ise doğrudan sizden toplanır.</p>
+
+<hr>
+
+<h2>[[h2]]. Saklama Süreleri</h2>
+<ul>
+<li><strong>Cihazınızdaki veriler:</strong> uygulamayı silene veya uygulama verilerini temizleyene kadar.</li>
+[[?hesap]]<li><strong>Hesap[[?bulutKayit]] ve buluttaki ilerleme[[/bulutKayit]]:</strong> hesabınızı silene kadar.</li>
+[[/hesap]][[?analiz]]<li><strong>Kullanım verileri:</strong> en fazla 14 ay.</li>
+[[/analiz]][[?cokme]]<li><strong>Çökme raporları:</strong> 90 gün; ardından Google silme sürecini başlatır.</li>
+[[/cokme]][[?kurulumKimligi]]<li><strong>{{kurulumKimligi.tr}}:</strong> silinmesi talep edilene kadar; Google bunları talepten sonra 180 gün içinde sistemlerinden kaldırır.</li>
+[[/kurulumKimligi]][[?reklam]]<li><strong>Reklam verileri:</strong> Google’ın kendi saklama politikalarına göre.</li>
+[[/reklam]]<li><strong>Destek yazışmaları:</strong> son mesajdan itibaren en fazla 2 yıl; hukuki uyuşmazlık hâlinde uyuşmazlık sonuçlanana kadar.</li>
+[[?satinAlma]]<li><strong>İşlem kayıtları:</strong> vergi ve ticaret mevzuatındaki süre boyunca.</li>
+[[/satinAlma]]</ul>
+<p>İşleme amacı ortadan kalktığında kişisel verileriniz silinir, yok edilir veya anonim hâle getirilir.</p>
+
+<hr>
+
+<h2>[[h2]]. Seçenekleriniz</h2>
+<ul>
+[[?izin]]<li><strong>{{izinliler.tr}}:</strong> uygulamadaki Ayarlar → Gizlilik tercihleri bölümü.</li>
+[[/izin]][[?hesap]]<li><strong>Hesap:</strong> Ayarlar → Hesabı sil. Uygulama telefonunuzda yoksa <a href="{{site}}/{{slug}}/delete-account" style="color: var(--accent-soft);">hesap silme sayfası</a>.</li>
+[[/hesap]][[?bildirim]]<li><strong>Bildirimler:</strong> uygulamanın veya cihazınızın bildirim ayarları.</li>
+[[/bildirim]][[?reklam]]<li><strong>İzleme ve reklam kimliği:</strong> iPhone’da Ayarlar → Gizlilik ve Güvenlik → İzleme; Android’de Google reklam ayarları.</li>
+[[/reklam]]<li><strong>Cihazınızdaki veriler:</strong> uygulamayı silin.</li>
+</ul>
+
+<hr>
+
+<h2>[[h2]]. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
+<p>KVKK’nın 11. maddesi uyarınca veri sorumlusuna başvurarak:</p>
+<ul>
+<li>Kişisel verilerinizin işlenip işlenmediğini öğrenme,</li>
+<li>Kişisel verileriniz işlenmişse buna ilişkin bilgi talep etme,</li>
+<li>Kişisel verilerinizin işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+<li>Yurt içinde veya yurt dışında kişisel verilerinizin aktarıldığı üçüncü kişileri bilme,</li>
+<li>Kişisel verilerinizin eksik veya yanlış işlenmiş olması hâlinde bunların düzeltilmesini isteme,</li>
+<li>KVKK’nın 7. maddesinde öngörülen şartlar çerçevesinde kişisel verilerinizin silinmesini veya yok edilmesini isteme,</li>
+<li>Düzeltme, silme veya yok etme işlemlerinin, kişisel verilerinizin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>
+<li>İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,</li>
+<li>Kişisel verilerinizin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme</li>
+</ul>
+<p>haklarına sahipsiniz.</p>
+
+<hr>
+
+<h2>[[h2]]. Başvuru Yöntemi</h2>
+<p>Haklarınızı kullanmak için talebinizi <strong><a href="mailto:{{eposta}}" style="color: var(--accent-soft);">{{eposta}}</a></strong> adresine e-posta ile iletebilirsiniz. Yazılı başvuru yapmak isterseniz posta adresimizi aynı e-postadan isteyebilirsiniz. Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ uyarınca başvurunuzda şu bilgiler yer almalıdır:</p>
+<ul>
+<li>Adınız ve soyadınız</li>
+<li>Türkiye Cumhuriyeti vatandaşıysanız T.C. kimlik numaranız; yabancıysanız uyruğunuz ve pasaport numaranız veya varsa kimlik numaranız</li>
+<li>Tebligata esas yerleşim yeri veya iş yeri adresiniz</li>
+<li>Varsa bildirime esas e-posta adresiniz, telefon ve faks numaranız</li>
+<li>Talep konunuz</li>
+</ul>
+<p>Başvurunuz, talebin niteliğine göre en kısa sürede ve en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. İşlemin ayrıca bir maliyet gerektirmesi hâlinde, Kişisel Verileri Koruma Kurulu tarafından belirlenen tarifedeki ücret alınabilir.</p>
+[[!hesap]][[?firebase]]<p>{{ad}}’de hesap bulunmadığından, Google’ın cihazınızla ilgili tuttuğu verileri kimliğinizle eşleştiremeyebiliriz. Bu durumda size bilgi verir ve bu metindeki seçenekleri kullanmanıza yardımcı oluruz.</p>[[/firebase]][[/hesap]]
+<p>Başvurunuz reddedilirse, verilen cevabı yetersiz bulursanız veya süresinde cevap verilmezse Kişisel Verileri Koruma Kurulu’na şikâyette bulunabilirsiniz. Şikâyet süresi, cevabı öğrendiğiniz tarihten itibaren 30 gün ve her hâlde başvuru tarihinden itibaren 60 gündür.</p>
+
+<hr>
+
+<h2>[[h2]]. Çocuklar</h2>
+<p>{{ad}} genel kitleye yöneliktir ve 13 yaşından küçük çocukları hedeflemez. Bu yaştaki çocuklardan, gerekli ebeveyn izni olmadan bilerek kişisel veri toplamayız. Bir çocuğun verilerinin toplandığını düşünüyorsanız bize yazın; silinebilecek verileri silmenize yardımcı oluruz.</p>
+
+<hr>
+
+<h2>[[h2]]. Değişiklikler</h2>
+<p>Bu aydınlatma metnini uygulama veya mevzuat değiştikçe güncelleyebiliriz. Güncel metin bu sayfada yayımlanır ve yukarıdaki “Son Güncelleme” tarihi değiştirilir. Yeni bir işleme rıza gerektirirse önce onayınızı isteriz.</p>
+
+<hr>
+
+<h2>[[h2]]. İletişim</h2>
+<p>Kişisel verilerinizle ilgili her türlü soru ve talebiniz için {{yayinci}}’e şu adresten ulaşabilirsiniz:<br><strong><a href="mailto:{{eposta}}" style="color: var(--accent-soft);">{{eposta}}</a></strong></p>
+<p>Ayrıca bkz.: <a href="{{site}}/{{slug}}/privacy" style="color: var(--accent-soft);">Gizlilik Politikası (İngilizce)</a> · <a href="{{site}}/{{slug}}/terms" style="color: var(--accent-soft);">Kullanım Koşulları (İngilizce)</a></p>
+
+<hr>
+<div class="footer-center">© {{yil}} {{yayinci}}. Tüm hakları saklıdır.</div>

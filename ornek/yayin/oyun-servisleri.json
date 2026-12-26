@@ -1,0 +1,26 @@
+{
+  "playProje": "",
+  "tablolar": [
+    {
+      "id": "stars",
+      "ad": {
+        "en": "Stars",
+        "tr": "Yıldızlar"
+      }
+    }
+  ],
+  "basarimlar": [
+    {
+      "id": "levels_10",
+      "puan": 10,
+      "ad": {
+        "en": "First Steps",
+        "tr": "İlk Adımlar"
+      },
+      "aciklama": {
+        "en": "Clear 10 levels",
+        "tr": "10 bölüm geç"
+      }
+    }
+  ]
+}
